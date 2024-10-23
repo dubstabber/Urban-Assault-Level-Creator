@@ -8,7 +8,6 @@ func _ready() -> void:
 
 
 func _on_index_pressed(index: int) -> void:
-	if CurrentMapData.border_selected_sector >= 0 and CurrentMapData.hgt_map.size() > 0:
-		match index:
-			3:
-				%SectorHeightWindow.popup()
+	var item_text = get_parent().get_item_text(index)
+	if item_text == "Change sector height":
+		%SectorHeightWindow.popup()
