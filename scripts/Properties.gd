@@ -175,7 +175,7 @@ func _update_properties():
 		%NoUnitLabel.hide()
 		var i = 1
 		if CurrentMapData.selected_unit is HostStation:
-			for hs in %HostStations.get_children():
+			for hs in CurrentMapData.host_stations.get_children():
 				if CurrentMapData.selected_unit == hs: break
 				else: i += 1
 			%SquadProperties.hide()
